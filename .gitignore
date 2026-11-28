@@ -1,0 +1,5 @@
+node_modules/
+.wrangler/
+# Coordonnees personnelles et CV qui les contient : jamais dans le depot
+cv/prive.json
+cv/prive/

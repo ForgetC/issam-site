@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b5f8a">
+<title>Issam Yayaoui · Support informatique, réseaux et cybersécurité · Béziers</title>
+<meta name="description" content="Issam Yayaoui, lycéen à Béziers. Trois périodes de stage en support informatique&nbsp;: déploiement de PC, dépannage, Windows et Debian, NAS Synology, VPN. Je cherche un stage en cybersécurité, réseaux et informatique.">
+<link rel="canonical" href="https://issam.yayaoui.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Issam Yayaoui · Support informatique, réseaux et cybersécurité">
+<meta property="og:description" content="Lycéen à Béziers, je cherche un stage en cybersécurité, réseaux et informatique.">
+<meta property="og:url" content="https://issam.yayaoui.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Issam Yayaoui",
+  "url": "https://issam.yayaoui.com/",
+  "email": "mailto:issam@yayaoui.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Béziers", "addressCountry": "FR" },
+  "alumniOf": [{ "@type": "HighSchool", "name": "Lycée Jean Moulin" }],
+  "knowsAbout": ["Support informatique", "Maintenance matérielle", "Windows", "Debian", "Linux", "Hyper-V", "Active Directory", "NAS Synology", "VPN", "WordPress", "Réseaux informatiques"],
+  "knowsLanguage": ["fr", "en"]
+}
+</script>
+<style>
+  :root {
+    --bg: #f5f7fa; --surface: #ffffff; --fg: #141a22; --muted: #566170; --line: #dde3ea;
+    --accent: #0b5f8a; --accent-soft: #e2eff6; --hot: #b4541a;
+    --mono: ui-monospace, "Cascadia Code", "SF Mono", Consolas, "Liberation Mono", monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1117; --surface: #151b23; --fg: #e6ebf1; --muted: #9aa6b4; --line: #26303b;
+            --accent: #5cc0ee; --accent-soft: #12283a; --hot: #f0a36b; }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
+  a { color: var(--accent); }
+  nav { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; font-size: 0.92rem; }
+  nav .me { font-family: var(--mono); font-weight: 700; }
+  nav .me::before { content: "~/"; color: var(--accent); }
+  nav ul { display: flex; gap: 18px; list-style: none; margin: 0; padding: 0; }
+  nav a { color: var(--muted); text-decoration: none; }
+  nav a:hover { color: var(--accent); }
+  @media (max-width: 640px) { nav ul { display: none; } }
+
+  .hero { padding: 52px 0 40px; }
+  .eyebrow { display: inline-block; font-family: var(--mono); color: var(--hot); font-weight: 700; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; margin: 0 0 16px; border: 1px solid currentColor; border-radius: 999px; padding: 3px 12px; }
+  .hero h1 { font-weight: 800; font-size: clamp(2.2rem, 6vw, 3.5rem); line-height: 1.08; margin: 0 0 18px; letter-spacing: -0.025em; text-wrap: balance; }
+  .hero h1 em { color: var(--accent); font-style: normal; }
+  .hero p.lead { font-size: 1.15rem; color: var(--muted); max-width: 650px; margin: 0 0 28px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn { display: inline-block; padding: 11px 18px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 0.96rem; border: 1px solid var(--accent); }
+  .btn.primary { background: var(--accent); color: var(--bg); }
+  .btn.ghost { color: var(--accent); }
+  .btn:hover { filter: brightness(1.1); }
+
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  .stat { background: var(--surface); padding: 18px 16px; }
+  .stat b { display: block; font-family: var(--mono); font-size: 1.7rem; color: var(--accent); line-height: 1.15; }
+  .stat span { font-size: 0.88rem; color: var(--muted); }
+  @media (max-width: 640px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+
+  section { padding: 64px 0 0; }
+  h2 { font-weight: 800; font-size: 1.8rem; letter-spacing: -0.02em; margin: 0 0 6px; }
+  h2::before { content: "# "; font-family: var(--mono); color: var(--accent); font-weight: 400; }
+  .kicker { color: var(--muted); margin: 0 0 26px; }
+  .story p { margin: 0 0 16px; max-width: 700px; }
+
+  .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  @media (max-width: 700px) { .cards { grid-template-columns: 1fr; } }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
+  .card .tag { display: inline-block; font-family: var(--mono); font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); background: var(--accent-soft); border-radius: 6px; padding: 2px 8px; margin-bottom: 10px; }
+  .card h3 { margin: 0 0 8px; font-size: 1.12rem; }
+  .card p { margin: 0; color: var(--muted); font-size: 0.96rem; }
+  .card.feature { grid-column: 1 / -1; border-color: var(--accent); }
+
+  .timeline { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--line); }
+  .timeline > li { position: relative; padding: 0 0 30px 26px; }
+  .timeline > li::before { content: ""; position: absolute; left: -7px; top: 8px; width: 12px; height: 12px; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); }
+  .timeline > li.now::before { background: var(--accent); }
+  .timeline .when { font-family: var(--mono); font-size: 0.82rem; color: var(--hot); font-weight: 700; }
+  .timeline h3 { margin: 2px 0 2px; font-size: 1.1rem; }
+  .timeline .where { color: var(--muted); font-size: 0.93rem; margin: 0 0 8px; }
+  .timeline ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 0.96rem; }
+  .timeline ul li { margin: 3px 0; }
+
+  .tools { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px 28px; }
+  @media (max-width: 700px) { .tools { grid-template-columns: 1fr; } }
+  .tools h3 { font-size: 0.95rem; margin: 0 0 8px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 0; }
+  .chips li { background: var(--accent-soft); border-radius: 7px; padding: 4px 10px; font-size: 0.9rem; }
+
+  .next { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--hot); border-radius: 14px; padding: 26px; }
+  .next p { margin: 0 0 12px; }
+  .next p:last-child { margin: 0; }
+
+  .contact { text-align: center; padding: 72px 0 40px; }
+  .contact h2 { font-size: 2.1rem; }
+  .contact h2::before { content: none; }
+  .contact p { color: var(--muted); margin: 0 auto 24px; max-width: 520px; }
+  .contact .actions { justify-content: center; }
+  footer { border-top: 1px solid var(--line); margin-top: 48px; padding: 22px 0 36px; color: var(--muted); font-size: 0.85rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Navigation principale">
+    <span class="me">issam-yayaoui</span>
+    <ul>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#realisations">Ce que j'ai fait</a></li>
+      <li><a href="#parcours">Parcours</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <p class="eyebrow">Disponible pour un stage</p>
+    <h1>Moi, c'est Issam.<br>Je monte, j'installe et je <em>dépanne</em>.</h1>
+    <p class="lead">Lycéen à Béziers, j'ai déjà passé trois périodes de stage en support informatique&nbsp;: des PC à préparer et à déployer, des pannes à trouver, des systèmes et du réseau à configurer. Je cherche maintenant un stage en cybersécurité, réseaux et informatique.</p>
+    <div class="actions">
+      <a class="btn primary" href="/Issam_Yayaoui_CV.pdf">Télécharger mon CV</a>
+      <a class="btn ghost" href="mailto:issam@yayaoui.com">issam@yayaoui.com</a>
+    </div>
+  </header>
+
+  <div class="stats" role="list">
+    <div class="stat" role="listitem"><b>3</b><span>périodes de stage en support informatique</span></div>
+    <div class="stat" role="listitem"><b>2</b><span>entreprises, à Béziers</span></div>
+    <div class="stat" role="listitem"><b>2 OS</b><span>installés et configurés&nbsp;: Windows et Debian</span></div>
+    <div class="stat" role="listitem"><b>B1</b><span>en anglais, français natif</span></div>
+  </div>
+
+  <section id="apropos" class="story" aria-labelledby="apropos-titre">
+    <h2 id="apropos-titre">À propos</h2>
+    <p class="kicker">Qui je suis, en trois phrases.</p>
+    <p>Je suis en cours de formation au lycée Jean Moulin. Ce qui me plaît, c'est le concret&nbsp;: ouvrir une machine, comprendre pourquoi elle ne démarre plus, la remettre en service et la rendre à quelqu'un qui peut de nouveau travailler.</p>
+    <p>Chez Informatique System, j'ai appris le métier sur le terrain, en atelier comme chez les clients&nbsp;: préparation de parcs de PC, diagnostic matériel et logiciel, installation de systèmes, configuration de NAS et de VPN.</p>
+    <p>Curieux et à l'aise en équipe, je veux aller plus loin côté réseaux et sécurité.</p>
+  </section>
+
+  <section id="realisations" aria-labelledby="realisations-titre">
+    <h2 id="realisations-titre">Ce que j'ai fait</h2>
+    <p class="kicker">Du concret, appris en stage.</p>
+    <div class="cards">
+      <article class="card feature">
+        <span class="tag">Déploiement</span>
+        <h3>Préparer et déployer des parcs de PC</h3>
+        <p>Préparation, configuration et déploiement de parcs informatiques, PC portables et tours Terra et Lenovo&nbsp;: installation des pilotes et des logiciels, création des comptes utilisateurs, installation du Pack Office, montage des postes et des écrans.</p>
+      </article>
+      <article class="card">
+        <span class="tag">Dépannage</span>
+        <h3>Trouver la panne</h3>
+        <p>Diagnostic et dépannage matériel et logiciel&nbsp;: disques durs, cartes mères, claviers. Mises à jour de BIOS, tests de disques sur serveur rack et contrôle de conformité du matériel.</p>
+      </article>
+      <article class="card">
+        <span class="tag">Systèmes</span>
+        <h3>Windows, Debian et Hyper-V</h3>
+        <p>Installation de systèmes d'exploitation&nbsp;: Windows sur les postes, Debian (Linux) dans des machines virtuelles Hyper-V. Création des comptes utilisateurs, postes reliés au domaine de l'entreprise.</p>
+      </article>
+      <article class="card">
+        <span class="tag">Réseau</span>
+        <h3>NAS Synology et VPN</h3>
+        <p>Configuration de NAS Synology (DSM) et de VPN. Utilisation d'un client VPN pour accéder au domaine de l'entreprise à distance.</p>
+      </article>
+      <article class="card">
+        <span class="tag">Web</span>
+        <h3>Des sites hébergés en local</h3>
+        <p>Hébergement et tests de sites WordPress en local avec WampServer (Apache, MySQL, PHP). Initiation au langage Markdown.</p>
+      </article>
+      <article class="card">
+        <span class="tag">Utilisateurs</span>
+        <h3>Sur site, avec les clients</h3>
+        <p>Interventions sur site, installation de périphériques et assistance technique aux utilisateurs. Transfert de données et préparation du matériel avant réparation.</p>
+      </article>
+      <article class="card">
+        <span class="tag">Production</span>
+        <h3>Panneaux publicitaires sur mesure</h3>
+        <p>En agence de publicité&nbsp;: création de panneaux personnalisés selon les besoins des clients, sur imprimantes et outils de production graphique, avec des commandes livrées dans les délais.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="parcours" aria-labelledby="parcours-titre">
+    <h2 id="parcours-titre">Parcours</h2>
+    <p class="kicker">Stages et formation.</p>
+    <ol class="timeline">
+      <li class="now">
+        <span class="when">Nov. – déc. 2025 · Mars – avr. 2026</span>
+        <h3>Stagiaire technicien support et systèmes</h3>
+        <p class="where">Informatique System · Béziers</p>
+        <ul>
+          <li>Préparation, configuration et déploiement de parcs informatiques (portables et tours Terra, Lenovo).</li>
+          <li>Diagnostic et dépannage de pannes matérielles et logicielles.</li>
+          <li>Installation de Windows et de Debian Linux (machines virtuelles Hyper-V).</li>
+          <li>Configuration de NAS Synology et de VPN.</li>
+          <li>Hébergement et tests de sites web en local (WampServer, WordPress).</li>
+          <li>Interventions sur site, installation de périphériques, assistance aux utilisateurs.</li>
+        </ul>
+      </li>
+      <li>
+        <span class="when">Juin – juil. 2025</span>
+        <h3>Stagiaire en support informatique</h3>
+        <p class="where">Informatique System · Béziers</p>
+        <ul>
+          <li>Diagnostic et dépannage matériel&nbsp;: disques durs, cartes mères, claviers.</li>
+          <li>Installation et configuration de PC&nbsp;: pilotes, logiciels, comptes utilisateurs.</li>
+          <li>Mises à jour de BIOS et résolution de problèmes techniques (support Terra).</li>
+          <li>Tests de disques sur serveur rack et contrôle de conformité du matériel.</li>
+          <li>Montage de postes et installation d'écrans.</li>
+          <li>Accès au domaine par client VPN, installation du Pack Office, transfert de données.</li>
+        </ul>
+      </li>
+      <li>
+        <span class="when">2024 – 2025</span>
+        <h3>Production graphique</h3>
+        <p class="where">Béziers Enseigne, agence de publicité · Béziers</p>
+        <ul>
+          <li>Utilisation des imprimantes et des outils de production graphique.</li>
+          <li>Création de panneaux publicitaires personnalisés selon les besoins des clients.</li>
+          <li>Commandes réalisées dans les délais.</li>
+        </ul>
+      </li>
+      <li>
+        <span class="when">2023 – 2027</span>
+        <h3>Lycée Jean Moulin</h3>
+        <p class="where">En cours de formation</p>
+      </li>
+      <li>
+        <span class="when">2019 – 2023</span>
+        <h3>Collège Paul Riquet</h3>
+        <p class="where">Diplôme national du brevet</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="outils" aria-labelledby="outils-titre">
+    <h2 id="outils-titre">Boîte à outils</h2>
+    <p class="kicker">Ce que je sais utiliser.</p>
+    <div class="tools">
+      <div><h3>Matériel</h3><ul class="chips"><li>Assemblage et montage de PC</li><li>Diagnostic de pannes</li><li>Disques durs, cartes mères</li><li>BIOS / UEFI</li><li>PC Terra et Lenovo</li><li>Écrans et périphériques</li><li>Serveur rack</li></ul></div>
+      <div><h3>Systèmes</h3><ul class="chips"><li>Windows</li><li>Debian (Linux)</li><li>Hyper-V</li><li>Machines virtuelles</li><li>Postes en domaine (Active Directory)</li><li>Comptes utilisateurs</li><li>Pilotes et logiciels</li></ul></div>
+      <div><h3>Réseaux et stockage</h3><ul class="chips"><li>NAS Synology (DSM)</li><li>VPN</li><li>Accès distant au domaine</li><li>Transfert de données</li></ul></div>
+      <div><h3>Web et bureautique</h3><ul class="chips"><li>WampServer (Apache, MySQL, PHP)</li><li>WordPress</li><li>Markdown</li><li>Microsoft Office</li></ul></div>
+      <div><h3>Langues</h3><ul class="chips"><li>Français (langue maternelle)</li><li>Anglais (B1)</li></ul></div>
+      <div><h3>Savoir-être</h3><ul class="chips"><li>Curiosité</li><li>Travail en équipe</li><li>Contact avec les clients</li><li>Respect des délais</li></ul></div>
+    </div>
+  </section>
+
+  <section id="suite" aria-labelledby="suite-titre">
+    <h2 id="suite-titre">Ce que je cherche</h2>
+    <p class="kicker">La suite.</p>
+    <div class="next">
+      <p>Un <strong>stage en cybersécurité, réseaux et informatique</strong>, pour mettre en pratique ce que je sais faire en maintenance, en diagnostic matériel et en réseaux, et apprendre auprès d'une équipe.</p>
+      <p>Ce que j'apporte dès le premier jour&nbsp;: je sais préparer un poste de A à Z, chercher une panne avec méthode et aider un utilisateur bloqué. J'ai l'habitude de l'atelier, des interventions chez les clients et du travail en équipe.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-titre">
+    <h2 id="contact-titre">Un stage à proposer ?</h2>
+    <p>Écrivez-moi, je réponds vite. Mon CV est disponible en PDF.</p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:issam@yayaoui.com">issam@yayaoui.com</a>
+      <a class="btn ghost" href="/Issam_Yayaoui_CV.pdf">CV (PDF)</a>
+    </div>
+  </section>
+
+  <footer>
+    <span>© Issam Yayaoui</span>
+    <span>Béziers, France</span>
+  </footer>
+</div>
+</body>
+</html>

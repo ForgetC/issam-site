@@ -1,0 +1,15 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "issam-cv",
+	"compatibility_date": "2026-10-01",
+	"assets": {
+		"directory": "./public",
+		"not_found_handling": "404-page"
+	},
+	"routes": [
+		{
+			"pattern": "issam.yayaoui.com",
+			"custom_domain": true
+		}
+	]
+}
