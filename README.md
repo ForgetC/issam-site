@@ -2,7 +2,8 @@
 
 🌐 https://issam.yayaoui.com
 
-Mon site et mon CV.
+Mon site et mon CV. Tout ce qui est poussé sur `main` est en ligne environ 1 minute plus tard
+(Cloudflare Workers Builds).
 
 ## Ce qu'il y a dans ce dépôt
 
